@@ -91,12 +91,14 @@
   <img src="./aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" width="140" />
 </p>
 
+- **AWS Certified Cloud Practitioner** - [**AWS Exam Preparation Application**](https://mrpaul98.github.io/aws_exam_prep/)
 ---
 
 ### 🚀 Featured GitHub Projects
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
+| [**aws_exam_prep**](https://mrpaul98.github.io/aws_exam_prep/) | Interactive web app for AWS certification exam preparation ([Repo](https://github.com/MrPaul98/aws_exam_prep)) | `AWS` `Web` `GitHub Pages` |
 | [**quiz_app_backend**](https://github.com/MrPaul98/quiz_app_backend) | Spring Boot backend packaged with Angular in a single JAR | `Java` `Spring Boot` `Angular` |
 | [**Quiz_app_frontEnd**](https://github.com/MrPaul98/Quiz_app_frontEnd) | Clean and simple frontend for the quiz application | `TypeScript` `Angular` |
 | [**Web-Socket**](https://github.com/MrPaul98/Web-Socket) | Real-time application with Vue.js frontend and Spring Boot backend | `Java` `Spring Boot` `Vue.js` |
